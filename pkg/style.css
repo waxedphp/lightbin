@@ -1,0 +1,76 @@
+
+/* ═══════════════════════════════════════════════════════════════
+   23. ROOM DETAIL — LIGHTBOX
+   ═══════════════════════════════════════════════════════════════ */
+
+.lightbin {
+  display: none;
+  position: fixed;
+  inset: 0;
+  /*background: rgba(10,6,2,.95);*/
+  background: rgba(8,8,8,.95);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+}
+.lightbin.active { display: flex; }
+
+.lightbin-inner {
+  position: relative;
+  max-width: 900px;
+  width: 90vw;
+}
+
+.lightbin-img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  /*background: linear-gradient(135deg, #2e2015, #4a3520 55%, #1a1208);*/
+  background: rgba(8,8,8,1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 6rem;
+  color: rgba(201,168,76,.2);
+}
+
+.lightbin-caption {
+  text-align: center;
+  margin-top: .8rem;
+  font-size: .75rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: rgba(245,240,232,.45);
+}
+
+.lightbin-close {
+  position: absolute;
+  top: -2.5rem; right: 0;
+  background: none;
+  border: none;
+  color: rgba(245,240,232,.6);
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color .2s;
+}
+.lightbin-close:hover { color: var(--gold); }
+
+.lightbin-nav {
+  position: absolute;
+  top: 50%; transform: translateY(-50%);
+  /*background: rgba(26,18,8,.7);*/
+  background: rgba(8,8,8,.7);
+  border: 1px solid rgba(201,168,76,.25);
+  color: var(--gold);
+  font-size: 1.2rem;
+  width: 48px; height: 48px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .2s;
+}
+.lightbin-nav:hover { background: rgba(201,168,76,.15); }
+.lightbin-prev { left: -60px; }
+.lightbin-next { right: -60px; }
